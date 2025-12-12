@@ -1,0 +1,79 @@
+(pytorch) rgzndrone@133e691d16cb:~/testzhuting/PatchTST_supervised/PatchTST_supervised/PatchTST_supervised/VQ-patchTST_classification/ETTm1$ python run_ettm1_96_real.py
+============================================================
+ETTm1数据集 VQ-PatchTST 分类任务训练
+预测长度: 96, 真实损失计算
+============================================================
+ETTm1数据集路径: /share/users/rgzndrone/testzhuting/PatchTST_supervised/PatchTST_supervised/PatchTST_supervised/dataset/ETTm1.csv
+[OK] ETTm1数据集验证成功
+[OK] 成功导入实验控制器
+[OK] 成功创建实验对象
+开始训练: ETTm1_96_REAL_TRAINING
+
+============================================================
+Starting REAL Training: ETTm1_96_REAL_TRAINING
+Dataset: ETTm1, Prediction Length: 96
+Epochs: 100, Batch Size: 8
+============================================================
+[LOADING] Loading specified pre-trained VQ from /share/users/rgzndrone/testzhuting/PatchTST_supervised/PatchTST_supervised/PatchTST_supervised/codebook/vqvae_best.pt
+[LOADING] Loading pre-trained codebook for etth1
+[WARNING] Safe load failed, trying unsafe load: Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class pathlib.PosixPath
+   - Vocab size: 512
+   - Embedding dim: 128
+PatchTST Classifier built:
+   - Input channels: 7
+   - Sequence length: 336
+   - Patch length: 16
+   - Number of patches: 41
+   - Model dimension: 128
+   - Number of classes: 12
+   - VQ enabled: True
+[OK] Model built successfully on cuda
+Creating FIXED classification labels...
+Fixed classification labels created: 34129 samples, 12 classes
+Class distribution: [2845 2844 2844 2844 2844 2844 2844 2844 2844 2844 2844 2844]
+train dataset loaded: 34560 samples
+train dataset: 34129 samples
+Creating FIXED classification labels...
+Fixed classification labels created: 11425 samples, 12 classes
+Class distribution: [953 952 952 952 952 952 952 952 952 952 952 952]
+test dataset loaded: 11856 samples
+test dataset: 11425 samples
+[OK] Classification data loaders built successfully
+  Training samples: 34129
+  Test samples: 11425
+  Training label distribution: tensor([1, 1, 1, 0, 0, 1, 0, 2, 1, 0, 1])
+[OK] Training setup completed
+  Loss function: CrossEntropyLoss
+  Optimizer: Adam (lr=1e-05)
+  Warning: NaN/Inf gradient in parameter pos_encoding at epoch 8, batch 1319
+Resetting optimizer due to bad gradients
+Epoch   9/50 | Loss: 2.484987 | Acc: 0.2500 | F1: 0.1607
+Epoch  10/50 | Loss: 2.485082 | Acc: 0.2500 | F1: 0.1111
+Epoch  11/50 | Loss: 2.485309 | Acc: 0.0000 | F1: 0.0000
+Epoch  12/50 | Loss: 2.485087 | Acc: 0.1250 | F1: 0.1250
+Epoch  13/50 | Loss: 2.484855 | Acc: 0.0000 | F1: 0.0000
+Epoch  14/50 | Loss: 2.485147 | Acc: 0.1250 | F1: 0.0278
+Epoch  15/50 | Loss: 2.485168 | Acc: 0.0000 | F1: 0.0000
+Epoch  16/50 | Loss: 2.485210 | Acc: 0.1250 | F1: 0.0278
+Epoch  17/50 | Loss: 2.484930 | Acc: 0.2500 | F1: 0.1250
+Epoch  18/50 | Loss: 2.485144 | Acc: 0.0000 | F1: 0.0000
+Epoch  19/50 | Loss: 2.485161 | Acc: 0.0000 | F1: 0.0000
+Epoch  20/50 | Loss: 2.485036 | Acc: 0.0000 | F1: 0.0000
+Epoch  21/50 | Loss: 2.485208 | Acc: 0.0000 | F1: 0.0000
+Epoch  22/50 | Loss: 2.485055 | Acc: 0.0000 | F1: 0.0000
+Epoch  23/50 | Loss: 2.485016 | Acc: 0.1250 | F1: 0.0278
+Early stopping triggered after 23 epochs
+
+[OK] Training completed successfully!
+[OK] Best Loss: 2.484855
+
+============================================================
+训练完成!
+
+最终训练指标:
+  classification_loss: 2.4850
+  train_accuracy: 0.1250
+  train_mse: 2.485016
+  train_mae: 2.485016
+  train_rmse: 1.576393
+  train_rse: 0.203118

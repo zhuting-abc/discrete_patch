@@ -1,0 +1,10 @@
+2025-12-10 19:20:07,419 - utils.logger - INFO - Logger initialized: logs\test_logging_20251210_192004
+2025-12-10 19:20:07,420 - utils.logger - ERROR - Model building failed: 'SimpleConfig' object has no attribute 'enc_in'
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\exp\exp_simple.py", line 141, in _build_model
+    self.model = self.model_class(self.args)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\models\PatchTST_codebook.py", line 136, in __init__
+    self.c_in = configs.enc_in
+                ^^^^^^^^^^^^^^
+AttributeError: 'SimpleConfig' object has no attribute 'enc_in'

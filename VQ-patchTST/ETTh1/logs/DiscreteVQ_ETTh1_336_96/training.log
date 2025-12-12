@@ -1,0 +1,4 @@
+2025-12-06 18:42:24,028 - utils.logger - INFO - Logger initialized: logs\DiscreteVQ_ETTh1_336_96
+2025-12-06 18:42:24,029 - utils.logger - INFO - Configuration saved: logs\DiscreteVQ_ETTh1_336_96\config.json
+2025-12-06 18:47:17,889 - utils.logger - INFO - VQ-Tokenizer training completed: {'use_vq': True, 'num_bins': 64, 'vocab_size': 500, 'patch_len': 16, 'use_discrete_output': True, 'output_vocab_size': 128, 'discretization_method': 'quantile', 'discrete_head_type': 'mixed', 'output_codebook_fitted': False}
+2025-12-06 18:47:42,136 - utils.logger - INFO - === Epoch 0 Started ===

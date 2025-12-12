@@ -1,0 +1,5 @@
+DiscreteVQ_ETTh1_336_96	mse:inf	mae:inf	rse:inf	discrete:True	train_time:867.9s
+DiscreteVQ_ETTh1_336_96	mse:inf	mae:inf	rse:inf	discrete:True	train_time:753.9s
+DiscreteVQ_ETTh1_336_96	mse:inf	mae:inf	rse:inf	discrete:True	train_time:1027.1s
+DiscreteVQ_ETTh1_336_96	mse:1.110163	mae:0.796950	rse:1.053643	discrete:True	train_time:1392.2s
+DiscreteVQ_ETTh1_336_96	mse:1.110081	mae:0.796596	rse:1.053604	discrete:True	train_time:3053.0s

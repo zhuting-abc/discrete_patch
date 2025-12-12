@@ -1,0 +1,67 @@
+Resolved dataset path: root_path='./dataset/', exists=True
+Args in experiment:
+Namespace(random_seed=2021, is_training=1, model_id='ETTh1_336_96', model='PatchTST', data='ETTh1', root_path='./dataset/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=96, fc_dropout=0.2, head_dropout=0.0, patch_len=16, stride=8, padding_patch='end', revin=1, affine=0, subtract_last=0, decomposition=0, kernel_size=25, individual=0, embed_type=0, enc_in=7, dec_in=7, c_out=7, d_model=128, n_heads=16, e_layers=3, d_layers=1, d_ff=256, moving_avg=25, factor=1, distil=True, dropout=0.2, embed='timeF', activation='gelu', output_attention=False, do_predict=False, num_workers=10, itr=1, train_epochs=30, batch_size=32, patience=3, learning_rate=0.0001, des='Exp', loss='mse', lradj='type3', pct_start=0.3, use_amp=False, ss_start_prob=0.0, ss_end_prob=0.4, ss_schedule='linear', ss_warmup=0.1, decode_strategy='topk', decode_topk=5, decode_temperature=1.0, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', test_flop=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTh1_336_96_PatchTST_ETTh1_ftM_sl336_ll48_pl96_dm128_nh16_el3_dl1_df256_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.5023951
+	speed: 0.4057s/iter; left time: 3075.9039s
+	iters: 200, epoch: 1 | loss: 0.5344738
+	speed: 0.3629s/iter; left time: 2715.1676s
+Epoch: 1 cost time: 94.87999486923218
+Epoch: 1, Steps: 256 | Train Loss: 0.5525566 Vali Loss: 0.8669662 Test Loss: 0.4751162
+Validation loss decreased (inf --> 0.866966).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.4164281
+	speed: 1.2890s/iter; left time: 9441.9180s
+	iters: 200, epoch: 2 | loss: 0.4118740
+	speed: 0.4330s/iter; left time: 3128.5727s
+Epoch: 2 cost time: 118.88275742530823
+Epoch: 2, Steps: 256 | Train Loss: 0.3789553 Vali Loss: 0.6715156 Test Loss: 0.3778017
+Validation loss decreased (0.866966 --> 0.671516).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 3 | loss: 0.3500953
+	speed: 1.1260s/iter; left time: 7959.8122s
+	iters: 200, epoch: 3 | loss: 0.3569900
+	speed: 0.4440s/iter; left time: 3094.0443s
+Epoch: 3 cost time: 110.13606381416321
+Epoch: 3, Steps: 256 | Train Loss: 0.3515081 Vali Loss: 0.6691436 Test Loss: 0.3755730
+Validation loss decreased (0.671516 --> 0.669144).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 4 | loss: 0.3311547
+	speed: 1.3900s/iter; left time: 9470.3739s
+	iters: 200, epoch: 4 | loss: 0.3217400
+	speed: 0.3710s/iter; left time: 2490.3067s
+Epoch: 4 cost time: 99.00374603271484
+Epoch: 4, Steps: 256 | Train Loss: 0.3438933 Vali Loss: 0.6495194 Test Loss: 0.3747291
+Validation loss decreased (0.669144 --> 0.649519).  Saving model ...
+Updating learning rate to 9e-05
+	iters: 100, epoch: 5 | loss: 0.3317251
+	speed: 1.3990s/iter; left time: 9173.2076s
+	iters: 200, epoch: 5 | loss: 0.3092730
+	speed: 0.3820s/iter; left time: 2466.7027s
+Epoch: 5 cost time: 115.84955167770386
+Epoch: 5, Steps: 256 | Train Loss: 0.3354226 Vali Loss: 0.6628077 Test Loss: 0.3754825
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 8.1e-05
+	iters: 100, epoch: 6 | loss: 0.3592621
+	speed: 1.1230s/iter; left time: 7075.9216s
+	iters: 200, epoch: 6 | loss: 0.3734238
+	speed: 0.5180s/iter; left time: 3212.1232s
+Epoch: 6 cost time: 120.00805234909058
+Epoch: 6, Steps: 256 | Train Loss: 0.3291757 Vali Loss: 0.6881430 Test Loss: 0.3816610
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 7.290000000000001e-05
+	iters: 100, epoch: 7 | loss: 0.3701498
+	speed: 1.2410s/iter; left time: 7501.7193s
+	iters: 200, epoch: 7 | loss: 0.3047484
+	speed: 0.3680s/iter; left time: 2187.9511s
+Epoch: 7 cost time: 96.20356321334839
+Epoch: 7, Steps: 256 | Train Loss: 0.3225655 Vali Loss: 0.7187599 Test Loss: 0.3833424
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : ETTh1_336_96_PatchTST_ETTh1_ftM_sl336_ll48_pl96_dm128_nh16_el3_dl1_df256_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.37472906708717346, mae:0.39987581968307495, rse:0.5814501643180847

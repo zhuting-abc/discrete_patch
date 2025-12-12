@@ -1,0 +1,31 @@
+--- exp_code_fixed.py.orig
++++ exp_code_fixed.py
+@@ -50,23 +50,8 @@
+         try:
+             from models.PatchTST_codebook import PatchTSTClassifier
+ 
+-            self.model = PatchTSTClassifier(
+-                enc_in=self.args.enc_in,
+-                n_classes=self.args.n_classes,
+-                seq_len=self.args.seq_len,
+-                pred_len=self.args.pred_len,
+-                e_layers=self.args.e_layers,
+-                n_heads=self.args.n_heads,
+-                d_model=self.args.d_model,
+-                d_ff=self.args.d_ff,
+-                dropout=self.args.dropout,
+-                activation=self.args.activation,
+-                embed=self.args.embed,
+-                freq=self.args.freq,
+-                patch_len=self.args.patch_len,
+-                stride=self.args.stride,
+-                use_vq=self.args.use_vq,
+-                vq_vocab_size=self.args.vq_vocab_size,
+-                vq_embedding_dim=self.args.vq_embedding_dim,
+-                vq_commitment_cost=self.args.vq_commitment_cost
+-            ).to(self.device)
++            self.model = PatchTSTClassifier(self.args).to(self.device)
+ 
+             print(f"✓ Model built successfully on {self.device}")
+             return True
+

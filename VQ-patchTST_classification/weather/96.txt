@@ -1,0 +1,16 @@
+Resetting optimizer due to bad gradients
+Early stopping triggered after 17 epochs
+
+[OK] Training completed successfully!
+[OK] Best Loss: 0.000000
+
+============================================================
+训练完成!
+
+最终训练指标:
+  classification_loss: 2.4852
+  train_accuracy: 0.2500
+  train_mse: 2.485235
+  train_mae: 2.485235
+  train_rmse: 1.576463
+  train_rse: 0.171580

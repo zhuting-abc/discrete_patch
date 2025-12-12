@@ -1,0 +1,26 @@
+Resolved dataset path: root_path='./dataset/', exists=True
+Args in experiment:
+Namespace(random_seed=2021, is_training=1, model_id='ETTm2_336_720', model='PatchTST', data='ETTm2', root_path='./dataset/', data_path='ETTm2.csv', features='M', target='OT', freq='t', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, fc_dropout=0.2, head_dropout=0.0, patch_len=16, stride=8, padding_patch='end', revin=1, affine=0, subtract_last=0, decomposition=0, kernel_size=25, individual=0, embed_type=0, enc_in=7, dec_in=7, c_out=7, d_model=128, n_heads=16, e_layers=3, d_layers=1, d_ff=256, moving_avg=25, factor=1, distil=True, dropout=0.2, embed='timeF', activation='gelu', output_attention=False, do_predict=False, num_workers=10, itr=1, train_epochs=30, batch_size=32, patience=3, learning_rate=0.0001, des='Exp', loss='mse', lradj='type3', pct_start=0.3, use_amp=False, ss_start_prob=0.0, ss_end_prob=0.4, ss_schedule='linear', ss_warmup=0.1, decode_strategy='topk', decode_topk=5, decode_temperature=1.0, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', test_flop=False)
+Use GPU: cuda:0
+>>>>>>>start training : ETTm2_336_720_PatchTST_ETTm2_ftM_sl336_ll48_pl720_dm128_nh16_el3_dl1_df256_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33505
+val 10801
+test 10801
+	iters: 100, epoch: 1 | loss: 0.5591486
+	speed: 0.5209s/iter; left time: 16310.0114s
+	iters: 200, epoch: 1 | loss: 0.7893173
+	speed: 0.4600s/iter; left time: 14356.4095s
+	iters: 300, epoch: 1 | loss: 0.8480897
+	speed: 0.4210s/iter; left time: 13098.4543s
+	iters: 400, epoch: 1 | loss: 0.3917337
+	speed: 0.5650s/iter; left time: 17521.2129s
+	iters: 500, epoch: 1 | loss: 0.4486772
+	speed: 0.7790s/iter; left time: 24079.9335s
+	iters: 600, epoch: 1 | loss: 0.3541011
+	speed: 0.4540s/iter; left time: 13989.3489s
+	iters: 700, epoch: 1 | loss: 0.4422279
+	speed: 0.4689s/iter; left time: 14401.3162s
+	iters: 800, epoch: 1 | loss: 0.8717389
+	speed: 0.4280s/iter; left time: 13102.6974s
+	iters: 900, epoch: 1 | loss: 0.4911199
+	speed: 0.4720s/iter; left time: 14400.1507s

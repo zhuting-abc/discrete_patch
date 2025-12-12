@@ -1,0 +1,160 @@
+============================================================
+ETTh1数据集 VQ-PatchTST 分类任务训练
+预测长度: 336, 真实损失计算
+============================================================
+ETTh1数据集路径: /share/users/rgzndrone/testzhuting/PatchTST_supervised/PatchTST_supervised/PatchTST_supervised/dataset/ETTh1.csv
+[OK] ETTh1数据集验证成功
+[OK] 成功导入实验控制器
+[OK] 成功创建实验对象
+开始训练: ETTh1_336_REAL_TRAINING
+
+============================================================
+Starting REAL Training: ETTh1_336_REAL_TRAINING
+Dataset: ETTh1, Prediction Length: 336
+Epochs: 100, Batch Size: 8
+============================================================
+[LOADING] Loading specified pre-trained VQ from /share/users/rgzndrone/testzhuting/PatchTST_supervised/PatchTST_supervised/PatchTST_supervised/codebook/vqvae_best.pt
+[LOADING] Loading pre-trained codebook for etth1
+[WARNING] Safe load failed, trying unsafe load: Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class pathlib.PosixPath
+   - Vocab size: 512
+   - Embedding dim: 128
+PatchTST Classifier built:
+   - Input channels: 7
+   - Sequence length: 336
+   - Patch length: 16
+   - Number of patches: 41
+   - Model dimension: 128
+   - Number of classes: 12
+   - VQ enabled: True
+[OK] Model built successfully on cuda
+Creating FIXED classification labels...
+Fixed classification labels created: 7969 samples, 12 classes
+Class distribution: [665 664 664 664 664 664 664 664 664 664 664 664]
+train dataset loaded: 8640 samples
+train dataset: 7969 samples
+Creating FIXED classification labels...
+Fixed classification labels created: 2545 samples, 12 classes
+Class distribution: [213 212 212 212 212 212 212 212 212 212 212 212]
+test dataset loaded: 3216 samples
+test dataset: 2545 samples
+[OK] Classification data loaders built successfully
+  Training samples: 7969
+  Test samples: 2545
+  Training label distribution: tensor([1, 1, 1, 0, 1, 2, 0, 1, 1])
+[OK] Training setup completed
+  Loss function: CrossEntropyLoss
+  Optimizer: Adam (lr=1e-05)
+Epoch   1/100 | Loss: 2.489197 | Acc: 0.0000 | F1: 0.0000
+Epoch   2/100 | Loss: 2.473815 | Acc: 0.1250 | F1: 0.0500
+Epoch   3/100 | Loss: 2.450452 | Acc: 0.2500 | F1: 0.2250
+Epoch   4/100 | Loss: 2.429624 | Acc: 0.1250 | F1: 0.0833
+Epoch   5/100 | Loss: 2.416539 | Acc: 0.2500 | F1: 0.2083
+Epoch   6/100 | Loss: 2.409402 | Acc: 0.1250 | F1: 0.1000
+Epoch   7/100 | Loss: 2.406112 | Acc: 0.0000 | F1: 0.0000
+Epoch   8/100 | Loss: 2.392011 | Acc: 0.1250 | F1: 0.1250
+Epoch   9/100 | Loss: 2.384519 | Acc: 0.1250 | F1: 0.1250
+Epoch  10/100 | Loss: 2.374278 | Acc: 0.1250 | F1: 0.1667
+Epoch  11/100 | Loss: 2.365014 | Acc: 0.0000 | F1: 0.0000
+Epoch  12/100 | Loss: 2.351936 | Acc: 0.2500 | F1: 0.1750
+Epoch  13/100 | Loss: 2.339648 | Acc: 0.0000 | F1: 0.0000
+Epoch  14/100 | Loss: 2.322690 | Acc: 0.2500 | F1: 0.2083
+Epoch  15/100 | Loss: 2.310458 | Acc: 0.1250 | F1: 0.1250
+Epoch  16/100 | Loss: 2.301187 | Acc: 0.0000 | F1: 0.0000
+Epoch  17/100 | Loss: 2.285592 | Acc: 0.3750 | F1: 0.3542
+Epoch  18/100 | Loss: 2.279876 | Acc: 0.1250 | F1: 0.0417
+Epoch  19/100 | Loss: 2.266481 | Acc: 0.0000 | F1: 0.0000
+Epoch  20/100 | Loss: 2.252919 | Acc: 0.2500 | F1: 0.2917
+Epoch  21/100 | Loss: 2.240065 | Acc: 0.1250 | F1: 0.1250
+Epoch  22/100 | Loss: 2.231158 | Acc: 0.1250 | F1: 0.1875
+Epoch  23/100 | Loss: 2.222147 | Acc: 0.1250 | F1: 0.0833
+Epoch  24/100 | Loss: 2.208581 | Acc: 0.2500 | F1: 0.2500
+Epoch  25/100 | Loss: 2.203360 | Acc: 0.1250 | F1: 0.1250
+Epoch  26/100 | Loss: 2.193799 | Acc: 0.2500 | F1: 0.2500
+Epoch  27/100 | Loss: 2.178605 | Acc: 0.2500 | F1: 0.2500
+Epoch  28/100 | Loss: 2.173266 | Acc: 0.1250 | F1: 0.2000
+Epoch  29/100 | Loss: 2.171167 | Acc: 0.1250 | F1: 0.1250
+Epoch  30/100 | Loss: 2.155940 | Acc: 0.3750 | F1: 0.2708
+Epoch  31/100 | Loss: 2.143674 | Acc: 0.2500 | F1: 0.2917
+Epoch  32/100 | Loss: 2.137275 | Acc: 0.0000 | F1: 0.0000
+Epoch  33/100 | Loss: 2.131440 | Acc: 0.1250 | F1: 0.1000
+Epoch  34/100 | Loss: 2.130325 | Acc: 0.5000 | F1: 0.4583
+Epoch  35/100 | Loss: 2.124350 | Acc: 0.2500 | F1: 0.2917
+Epoch  36/100 | Loss: 2.116545 | Acc: 0.2500 | F1: 0.2125
+Epoch  37/100 | Loss: 2.114195 | Acc: 0.2500 | F1: 0.2917
+Epoch  38/100 | Loss: 2.110511 | Acc: 0.1250 | F1: 0.1250
+Epoch  39/100 | Loss: 2.107203 | Acc: 0.2500 | F1: 0.2667
+Epoch  40/100 | Loss: 2.097290 | Acc: 0.2500 | F1: 0.2917
+Epoch  41/100 | Loss: 2.089027 | Acc: 0.1250 | F1: 0.0833
+Epoch  42/100 | Loss: 2.085229 | Acc: 0.1250 | F1: 0.1250
+Epoch  43/100 | Loss: 2.074643 | Acc: 0.1250 | F1: 0.1667
+Epoch  44/100 | Loss: 2.075367 | Acc: 0.2500 | F1: 0.1875
+Epoch  45/100 | Loss: 2.068786 | Acc: 0.5000 | F1: 0.6458
+Epoch  46/100 | Loss: 2.068092 | Acc: 0.1250 | F1: 0.1250
+Epoch  47/100 | Loss: 2.065316 | Acc: 0.5000 | F1: 0.4167
+Epoch  48/100 | Loss: 2.059530 | Acc: 0.1250 | F1: 0.1875
+Epoch  49/100 | Loss: 2.053366 | Acc: 0.2500 | F1: 0.1250
+  Epoch  50/100 | Loss: 2.052655 | Acc: 0.3750 | F1: 0.4167
+Epoch  51/100 | Loss: 2.045789 | Acc: 0.2500 | F1: 0.2917
+Epoch  52/100 | Loss: 2.037075 | Acc: 0.2500 | F1: 0.2917
+Epoch  53/100 | Loss: 2.031835 | Acc: 0.2500 | F1: 0.3000
+Epoch  54/100 | Loss: 2.033080 | Acc: 0.2500 | F1: 0.2917
+Epoch  55/100 | Loss: 2.032167 | Acc: 0.1250 | F1: 0.1500
+Epoch  56/100 | Loss: 2.030403 | Acc: 0.1250 | F1: 0.1250
+Epoch  57/100 | Loss: 2.021787 | Acc: 0.3750 | F1: 0.3500
+Epoch  58/100 | Loss: 2.017626 | Acc: 0.3750 | F1: 0.4167
+Epoch  59/100 | Loss: 2.012505 | Acc: 0.1250 | F1: 0.1250
+Epoch  60/100 | Loss: 2.013747 | Acc: 0.3750 | F1: 0.3333
+Epoch  61/100 | Loss: 2.004156 | Acc: 0.1250 | F1: 0.1667
+Epoch  62/100 | Loss: 2.005518 | Acc: 0.3750 | F1: 0.2708
+Epoch  63/100 | Loss: 1.999902 | Acc: 0.2500 | F1: 0.2917
+Epoch  64/100 | Loss: 1.998683 | Acc: 0.3750 | F1: 0.3750
+Epoch  65/100 | Loss: 1.998926 | Acc: 0.3750 | F1: 0.3333
+Epoch  66/100 | Loss: 1.997832 | Acc: 0.5000 | F1: 0.5417
+Epoch  67/100 | Loss: 1.995409 | Acc: 0.3750 | F1: 0.3333
+Epoch  68/100 | Loss: 1.988736 | Acc: 0.1250 | F1: 0.1667
+Epoch  69/100 | Loss: 1.993439 | Acc: 0.6250 | F1: 0.6875
+Epoch  70/100 | Loss: 1.991811 | Acc: 0.3750 | F1: 0.3333
+Epoch  71/100 | Loss: 1.992621 | Acc: 0.1250 | F1: 0.1250
+Epoch  72/100 | Loss: 1.989316 | Acc: 0.2500 | F1: 0.1875
+Epoch  73/100 | Loss: 1.984009 | Acc: 0.0000 | F1: 0.0000
+Epoch  74/100 | Loss: 1.981098 | Acc: 0.5000 | F1: 0.4583
+Epoch  75/100 | Loss: 1.979969 | Acc: 0.5000 | F1: 0.5000
+Epoch  76/100 | Loss: 1.980528 | Acc: 0.7500 | F1: 0.7417
+Epoch  77/100 | Loss: 1.980137 | Acc: 0.3750 | F1: 0.3750
+Epoch  78/100 | Loss: 1.974276 | Acc: 0.0000 | F1: 0.0000
+Epoch  79/100 | Loss: 1.967121 | Acc: 0.5000 | F1: 0.4500
+Epoch  80/100 | Loss: 1.964228 | Acc: 0.3750 | F1: 0.3500
+Epoch  81/100 | Loss: 1.970321 | Acc: 0.3750 | F1: 0.3750
+Epoch  82/100 | Loss: 1.961095 | Acc: 0.1250 | F1: 0.1875
+Epoch  83/100 | Loss: 1.963646 | Acc: 0.0000 | F1: 0.0000
+Epoch  84/100 | Loss: 1.962495 | Acc: 0.5000 | F1: 0.4167
+Epoch  85/100 | Loss: 1.958405 | Acc: 0.3750 | F1: 0.4167
+Epoch  86/100 | Loss: 1.953493 | Acc: 0.2500 | F1: 0.2917
+Epoch  87/100 | Loss: 1.949963 | Acc: 0.2500 | F1: 0.2917
+Epoch  88/100 | Loss: 1.947925 | Acc: 0.5000 | F1: 0.4792
+Epoch  89/100 | Loss: 1.951471 | Acc: 0.5000 | F1: 0.5000
+Epoch  90/100 | Loss: 1.948596 | Acc: 0.2500 | F1: 0.2500
+Epoch  91/100 | Loss: 1.943987 | Acc: 0.1250 | F1: 0.0833
+Epoch  92/100 | Loss: 1.947984 | Acc: 0.1250 | F1: 0.0833
+Epoch  93/100 | Loss: 1.945534 | Acc: 0.5000 | F1: 0.4583
+Epoch  94/100 | Loss: 1.938919 | Acc: 0.6250 | F1: 0.6667
+Epoch  95/100 | Loss: 1.938136 | Acc: 0.2500 | F1: 0.2500
+Epoch  96/100 | Loss: 1.933091 | Acc: 0.0000 | F1: 0.0000
+Epoch  97/100 | Loss: 1.937482 | Acc: 0.2500 | F1: 0.3333
+Epoch  98/100 | Loss: 1.935447 | Acc: 0.3750 | F1: 0.4417
+Epoch  99/100 | Loss: 1.929121 | Acc: 0.5000 | F1: 0.5833
+Epoch 100/100 | Loss: 1.930090 | Acc: 0.1250 | F1: 0.1250
+
+[OK] Training completed successfully!
+[OK] Best Loss: 1.929121
+
+============================================================
+训练完成!
+
+最终训练指标:
+  classification_loss: 1.9301
+  train_accuracy: 0.1250
+  train_mse: 1.930090
+  train_mae: 1.930090
+  train_rmse: 1.389277
+  train_rse: 0.224185

@@ -1,0 +1,75 @@
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2233
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2234
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2235
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2236
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2237
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2238
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2239
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2240
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2241
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2242
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2243
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2244
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2245
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2246
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2247
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2248
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2249
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2250
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2251
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2252
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2253
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2254
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2255
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2256
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2257
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2258
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2259
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2260
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2261
+Resetting optimizer due to bad gradients
+Warning: NaN/Inf gradient in parameter pos_encoding at epoch 17, batch 2262
+Resetting optimizer due to bad gradients
+Early stopping triggered after 18 epochs
+
+[OK] Training completed successfully!
+[OK] Best Loss: 0.000000
+
+============================================================
+训练完成!
+
+最终训练指标:
+  classification_loss: 2.4849
+  train_accuracy: 0.3125
+  train_mse: 2.484934
+  train_mae: 2.484934
+  train_rmse: 1.576367
+  train_rse: 0.276104

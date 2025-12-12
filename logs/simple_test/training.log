@@ -1,0 +1,30 @@
+2025-12-10 17:04:11,266 - utils.logger - INFO - Logger initialized: logs\simple_test
+2025-12-10 17:04:11,279 - utils.logger - ERROR - Model building failed: cannot instantiate 'PosixPath' on your system
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\exp\exp_simple.py", line 105, in _build_model
+    self.model = self.model_class(self.args)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\models\PatchTST_codebook.py", line 152, in __init__
+    self._build_model()
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\models\PatchTST_codebook.py", line 171, in _build_model
+    self.vq_codebook = VQCodebook(self.codebook_path, self.dataset_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\models\PatchTST_codebook.py", line 28, in __init__
+    self.load_pretrained_codebook()
+  File "C:\Users\lenovo\Desktop\PatchTST_supervised\models\PatchTST_codebook.py", line 56, in load_pretrained_codebook
+    codebook_data = torch.load(generic_codebook, map_location='cpu')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\Lib\site-packages\torch\serialization.py", line 1360, in load
+    return _load(
+           ^^^^^^
+  File "C:\Users\lenovo\anaconda3\Lib\site-packages\torch\serialization.py", line 1848, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\Lib\pathlib.py", line 1422, in __new__
+    raise NotImplementedError(
+NotImplementedError: cannot instantiate 'PosixPath' on your system
+2025-12-10 17:05:16,627 - utils.logger - INFO - Logger initialized: logs\simple_test
+2025-12-10 17:17:11,707 - utils.logger - INFO - Logger initialized: logs\simple_test
+2025-12-10 17:21:07,589 - utils.logger - INFO - Logger initialized: logs\simple_test
+2025-12-10 17:22:23,614 - utils.logger - INFO - Logger initialized: logs\simple_test
+2025-12-10 17:23:51,514 - utils.logger - INFO - Logger initialized: logs\simple_test
